@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purchase - Agriculture Drone</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #111;
+      color: white;
+    }
+
+    /* Simple Header */
+    header {
+      width: 100%;
+      background-color: transparent;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+      background-origin: padding-box;
+    }
+
+    header .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #00e5ff;
+    }
+
+    header a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+
+    header a:hover {
+      color: #00e5ff;
+    }
+
+    /* Title */
+    .title {
+      text-align: center;
+      margin: 80px 20px;
+    }
+
+    .title h1 {
+      font-size: 42px;
+      color: #00e5ff;
+      font-family: "Orbitron", sans-serif;
+    }
+
+    .title p {
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+      margin-top: 10px;
+      color: #ddd;
+      font-size: 18px;
+    }
+
+    /* Product Section */
+    .container {
+      width: 90%;
+      display: flex;
+      flex-direction: row;
+      gap: 40px;
+      margin: auto;
+    }
+
+    .product-image {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    /* Product Details */
+    .details {
+        display: flex;
+        flex-direction: column;
+        margin: 20px 0;
+    }
+
+    .details h2 {
+        font-family: "orbitron", sans-serif;
+      font-size: 22px;
+      color: #00e5ff;
+    }
+
+    .details p {
+      margin-top: 10px;
+      color: #ccc;
+      line-height: 1.5;
+    }
+
+    /* Specs */
+    .spec-box {
+      border: 1px solid #00e5ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    .spec-box h3 {
+      font-size: 18px;
+      color: #00e5ff;
+    }
+
+    .spec-box p {
+      margin-top: 5px;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    /* Price Box */
+    .price {
+      margin-top: 25px;
+      padding: 15px;
+      border: 1px solid #00e5ff;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    .price h2 {
+      font-size: 26px;
+      color: #00e5ff;
+    }
+
+    /* Button */
+    .buy-btn {
+      margin-top: 15px;
+      padding: 10px 25px;
+      background: transparent;
+      border: 1px solid #00e5ff;
+      color: #00e5ff;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .buy-btn:hover {
+      background-color: #00e5ff;
+      color: black;
+    }
+
+    /* Back Button */
+    .back-btn {
+      display: block;
+      margin: 40px auto;
+      padding: 10px 25px;
+      background: transparent;
+      border: 1px solid #00e5ff;
+      color: #00e5ff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .back-btn:hover {
+      background-color: #00e5ff;
+      color: black;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">AMBER WINGS</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="purchase.html">Purchase</a>
+    </div>
+  </header>
+
+  <!-- Title -->
+  <div class="title">
+    <h1>Purchase Agriculture Drone</h1>
+    <p>Smart, Efficient & Easy to Use</p>
+  </div>
+
+  <!-- Product Section -->
+  <div class="container">
+
+    <div class="product-img">
+        <img src="drone1-agriculture.avif" class="product-image" alt="Drone">
+    </div>
+
+    <div class="details">
+      <h2>About This Drone</h2>
+      <p>
+        This agriculture drone is designed for crop monitoring, spraying,
+        and smart farming. It helps farmers save time and increase
+        productivity using advanced UAV technology.
+      </p>
+
+      <div class="spec-box">
+        <h3>Flight Time</h3>
+        <p>Up to 40 minutes per charge</p>
+      </div>
+
+      <div class="spec-box">
+        <h3>Payload Capacity</h3>
+        <p>5 to 10 Liters</p>
+      </div>
+
+      <div class="spec-box">
+        <h3>Range</h3>
+        <p>Up to 5 KM</p>
+      </div>
+
+      <div class="spec-box">
+        <h3>Camera</h3>
+        <p>HD Camera with analytics</p>
+      </div>
+
+      <div class="price">
+        <h2>₹ 1,49,999</h2>
+        <button class="buy-btn">Proceed to Buy</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="window.location.href='index.html'">Back to Home</button>
+
+</body>
+</html>

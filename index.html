@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amber Wings - Defense &amp; Surveillance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header & Navigation -->
+<header id="mainHeader">
+  <div class="logo-container">
+    <img src="logo.avif" alt="Amber Wings Logo" class="logo-img">
+    <h1 class="logo-text">AMBER WINGS</h1>
+  </div>
+
+  <nav>
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#features" class="nav-link">Features</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#founders" class="nav-link">Founders</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+
+  <button class="buynow" type="button"> BUY AMBER</button>
+
+  <div id="scrollProgressBar"></div>
+</header>
+
+
+<div id="mobileMenuBackdrop" class="hidden"></div>
+
+<!-- Hero Section with Parallax Video & Typing -->
+<section class="hero" id="home">
+    <video autoplay muted loop id="heroVideo" data-playsinline>
+        <source src="file.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="hero-text">
+        <h1 id="hero-typing"></h1>
+        <p id="hero-subtitle" class="fade-in"></p>
+    </div>
+    <div class="scroll-indicator">
+        <span class="arrow"></span>
+        <span class="scroll-text">Scroll down</span>
+    </div>
+    <div id="ambientParticles"></div>
+</section>
+
+<!-- ===== CATEGORIES SECTION ===== -->
+<section class="categories" id="categories">
+  <h2>Our Key Sectors</h2>
+
+  <div class="category-container">
+
+  <!-- Agriculture Card -->
+  <div class="category-card" id="features">
+    <a href="agriculture.html" class="category-image-link">
+      <img class="category-img" src="./drone1-agriculture.avif" alt="Agriculture Drone">
+    </a>
+    <h4>Agriculture</h4>
+    <p>Precision farming and crop monitoring using smart drones.</p>
+
+    <button class="category-btn" onclick="openPage('agriculture.html')">
+      Know more
+    </button>
+  </div>
+
+  <!-- Logistics Card -->
+  <div class="category-card" >
+    <a href="logistics.html" class="category-image-link">
+      <img class="category-img" src="https://images.unsplash.com/photo-1629988804949-870218cc412f?auto=format" alt="Logistics Drone">
+    </a>
+    <h4>Logistics</h4>
+    <p>Efficient delivery and transport support with aerial systems.</p>
+
+    <button class="category-btn" onclick="openPage('logistics.html')">
+      Know more
+    </button>
+  </div>
+
+  <!-- Defense Card -->
+  <div class="category-card">
+    <a href="defense.html" class="category-image-link">
+      <img class="category-img" src="https://plus.unsplash.com/premium_photo-1752505319883-ef270ffeb218?auto=format" alt="Defense Drone">
+    </a>
+    <h4>Defense</h4>
+    <p>Advanced surveillance and border patrol drone technology.</p>
+
+    <button class="category-btn" onclick="openPage('defense.html')">
+      Know more
+    </button>
+  </div>
+
+</div>
+
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section id="about">
+  <div class="about-content">
+    <h2>Who We Are?</h2>
+    <p>
+      Powered by <strong>The ePlane Company</strong> and rooted in the heritage of <strong>IIT Madras</strong>, 
+      Amber Wings deploys autonomous air power for the sectors that shape our world.
+    </p>
+    <p>
+      We provide intelligent, mission-ready solutions for agriculture, defence, and healthcare — 
+      turning complex challenges into simple, reliable operations.
+    </p>
+  </div>
+</section>
+
+<!-- ===== FOUNDERS SECTION ===== -->
+<section id="founders">
+  <div class="founder-card">
+    <div class="founder-image">
+      <img src="./founder-image.jpg" alt="Amber Wings Founders">
+      <div class="image-caption">
+        <h4>Built From IIT Madras Innovation Lab</h4>
+        <p>Founders of Amber Wings: Arjun, Neha, and Raghav</p>
+      </div>
+    </div>
+
+    <div class="founder-text">
+      <h2>Founded by Arjun, Neha & Raghav</h2>
+      <p>
+        Amber Wings was founded by a passionate team from IIT Madras. 
+        We aim to revolutionize unmanned aerial systems by bringing 
+        cutting-edge innovation into defense, agriculture, and logistics.
+      </p>
+      <p>
+        With a dedicated R&D team and growing partnerships across India, 
+        Amber Wings is developing mission-ready drones to help make 
+        India self-reliant in the skies.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- =================== FOOTER ===================== -->
+<footer class="footer" id="contact">
+  <div class="footer-glow"></div>
+
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img src="logo.avif" alt="Amber Wings Logo" class="footer-logo">
+      <h3>AMBER WINGS</h3>
+      <p>Autonomous Air Power for Defense, Agriculture & Logistics.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#performance">Performance</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: info@amberwings.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 <span>Amber Wings Aerospace</span> | All Rights Reserved</p>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
